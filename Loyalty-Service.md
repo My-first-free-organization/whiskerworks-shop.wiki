@@ -5,3 +5,6 @@ Design review scheduled for Thursday, mockups attached below.
 
 ## Update 2026-11-30 06:52
 QA verified on Chrome, Firefox and Safari. Moving to Done.
+
+## Update 2026-12-04 13:04
+Could we split this into two tickets? The API part and the UI part are independent.
