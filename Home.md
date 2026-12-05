@@ -39,3 +39,4 @@ Welcome to the whiskerworks-shop wiki!
 - [[Sprint 163 notes|Sprint-163-Notes]]
 - [[Sprint 164 notes|Sprint-164-Notes]]
 - [[Sprint 165 notes|Sprint-165-Notes]]
+- [[Sprint 166 notes|Sprint-166-Notes]]

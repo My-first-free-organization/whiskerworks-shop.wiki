@@ -8,3 +8,6 @@ Blocked on the payments provider sandbox, they have an outage.
 
 ## Update 2026-12-01 07:04
 Moving to next sprint, capacity is full.
+
+## Update 2026-12-05 17:06
+Metrics after the fix: p95 latency down from 840 ms to 310 ms.
