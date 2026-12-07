@@ -11,3 +11,6 @@ Design review scheduled for Thursday, mockups attached below.
 
 ## Update 2026-12-02 06:53
 Reproduced on staging with the latest build. Looking into it now.
+
+## Update 2026-12-07 09:05
+This also affects the mobile app, cc mobile team.
