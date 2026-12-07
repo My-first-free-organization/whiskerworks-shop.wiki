@@ -8,3 +8,6 @@ Metrics after the fix: p95 latency down from 840 ms to 310 ms.
 
 ## Update 2026-12-01 13:05
 This also affects the mobile app, cc mobile team.
+
+## Update 2026-12-07 06:49
+Design review scheduled for Thursday, mockups attached below.
