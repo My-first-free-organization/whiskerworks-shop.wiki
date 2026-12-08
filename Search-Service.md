@@ -11,3 +11,6 @@ Could we split this into two tickets? The API part and the UI part are independe
 
 ## Update 2026-12-03 13:04
 Root cause looks like a race condition between the cart and inventory services.
+
+## Update 2026-12-08 13:05
+Confirmed fixed in production after the 14:00 deploy.
