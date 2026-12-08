@@ -8,3 +8,6 @@ Design review scheduled for Thursday, mockups attached below.
 
 ## Update 2026-12-03 17:06
 Moving to next sprint, capacity is full.
+
+## Update 2026-12-08 17:04
+Confirmed fixed in production after the 14:00 deploy.
