@@ -8,3 +8,6 @@ QA verified on Chrome, Firefox and Safari. Moving to Done.
 
 ## Update 2026-12-02 13:05
 Could we split this into two tickets? The API part and the UI part are independent.
+
+## Update 2026-12-08 06:55
+Could we split this into two tickets? The API part and the UI part are independent.
