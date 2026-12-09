@@ -8,3 +8,6 @@ Root cause looks like a race condition between the cart and inventory services.
 
 ## Update 2026-12-04 06:25
 Added a regression test, see the linked PR.
+
+## Update 2026-12-09 09:05
+Blocked on the payments provider sandbox, they have an outage.
