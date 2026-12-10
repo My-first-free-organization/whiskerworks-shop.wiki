@@ -8,3 +8,6 @@ Design review scheduled for Thursday, mockups attached below.
 
 ## Update 2026-12-05 07:30
 QA verified on Chrome, Firefox and Safari. Moving to Done.
+
+## Update 2026-12-10 13:04
+Confirmed fixed in production after the 14:00 deploy.
