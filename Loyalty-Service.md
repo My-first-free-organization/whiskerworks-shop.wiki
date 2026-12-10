@@ -11,3 +11,6 @@ Could we split this into two tickets? The API part and the UI part are independe
 
 ## Update 2026-12-09 17:06
 Confirmed fixed in production after the 14:00 deploy.
+
+## Update 2026-12-10 07:07
+Blocked on the payments provider sandbox, they have an outage.

@@ -6,4 +6,4 @@
 
 ## Decisions
 - Retry policy: 2 attempts
-- Owner: Squad Gps Collar R169
+- Owner: purr-reviewers
