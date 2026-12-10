@@ -8,3 +8,6 @@ Added a regression test, see the linked PR.
 
 ## Update 2026-12-05 13:04
 Root cause looks like a race condition between the cart and inventory services.
+
+## Update 2026-12-10 17:11
+Added a regression test, see the linked PR.
