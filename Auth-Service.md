@@ -11,3 +11,6 @@ Moving to next sprint, capacity is full.
 
 ## Update 2026-12-05 17:06
 Metrics after the fix: p95 latency down from 840 ms to 310 ms.
+
+## Update 2026-12-11 06:58
+Design review scheduled for Thursday, mockups attached below.
