@@ -11,3 +11,6 @@ This also affects the mobile app, cc mobile team.
 
 ## Update 2026-12-07 06:49
 Design review scheduled for Thursday, mockups attached below.
+
+## Update 2026-12-11 13:06
+Root cause looks like a race condition between the cart and inventory services.
