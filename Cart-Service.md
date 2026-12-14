@@ -11,3 +11,6 @@ Could we split this into two tickets? The API part and the UI part are independe
 
 ## Update 2026-12-08 06:55
 Could we split this into two tickets? The API part and the UI part are independent.
+
+## Update 2026-12-14 13:04
+This also affects the mobile app, cc mobile team.
