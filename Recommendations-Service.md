@@ -14,3 +14,6 @@ Reproduced on staging with the latest build. Looking into it now.
 
 ## Update 2026-12-07 09:05
 This also affects the mobile app, cc mobile team.
+
+## Update 2026-12-14 06:50
+Root cause looks like a race condition between the cart and inventory services.
