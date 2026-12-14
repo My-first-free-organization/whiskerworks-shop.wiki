@@ -11,3 +11,6 @@ Could we split this into two tickets? The API part and the UI part are independe
 
 ## Update 2026-12-07 13:05
 Confirmed fixed in production after the 14:00 deploy.
+
+## Update 2026-12-14 09:04
+This also affects the mobile app, cc mobile team.
