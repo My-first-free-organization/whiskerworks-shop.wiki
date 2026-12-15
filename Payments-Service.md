@@ -14,3 +14,6 @@ Confirmed fixed in production after the 14:00 deploy.
 
 ## Update 2026-12-09 06:49
 Root cause looks like a race condition between the cart and inventory services.
+
+## Update 2026-12-15 17:05
+QA verified on Chrome, Firefox and Safari. Moving to Done.
