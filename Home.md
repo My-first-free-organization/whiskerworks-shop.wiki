@@ -61,3 +61,4 @@ Welcome to the whiskerworks-shop wiki!
 - [[Sprint 185 notes|Sprint-185-Notes]]
 - [[Sprint 186 notes|Sprint-186-Notes]]
 - [[Sprint 187 notes|Sprint-187-Notes]]
+- [[Sprint 188 notes|Sprint-188-Notes]]

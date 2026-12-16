@@ -11,3 +11,6 @@ Metrics after the fix: p95 latency down from 840 ms to 310 ms.
 
 ## Update 2026-12-09 13:05
 This also affects the mobile app, cc mobile team.
+
+## Update 2026-12-16 17:04
+QA verified on Chrome, Firefox and Safari. Moving to Done.
