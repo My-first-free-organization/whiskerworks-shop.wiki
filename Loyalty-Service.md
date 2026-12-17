@@ -14,3 +14,6 @@ Confirmed fixed in production after the 14:00 deploy.
 
 ## Update 2026-12-10 07:07
 Blocked on the payments provider sandbox, they have an outage.
+
+## Update 2026-12-17 13:04
+Added a regression test, see the linked PR.
