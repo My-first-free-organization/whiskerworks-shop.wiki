@@ -14,3 +14,6 @@ This also affects the mobile app, cc mobile team.
 
 ## Update 2026-12-16 17:04
 QA verified on Chrome, Firefox and Safari. Moving to Done.
+
+## Update 2026-12-17 07:02
+Confirmed fixed in production after the 14:00 deploy.

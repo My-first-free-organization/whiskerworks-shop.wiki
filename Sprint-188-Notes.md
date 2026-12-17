@@ -6,4 +6,4 @@
 
 ## Decisions
 - Retry policy: 2 attempts
-- Owner: Squad Mouse Toy R186
+- Owner: QA Automation
