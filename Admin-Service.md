@@ -14,3 +14,6 @@ Design review scheduled for Thursday, mockups attached below.
 
 ## Update 2026-12-11 13:06
 Root cause looks like a race condition between the cart and inventory services.
+
+## Update 2026-12-18 17:04
+Could we split this into two tickets? The API part and the UI part are independent.
