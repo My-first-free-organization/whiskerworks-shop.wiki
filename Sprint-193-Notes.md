@@ -6,4 +6,4 @@
 
 ## Decisions
 - Retry policy: 3 attempts
-- Owner: Data Engineering
+- Owner: Architecture Board
