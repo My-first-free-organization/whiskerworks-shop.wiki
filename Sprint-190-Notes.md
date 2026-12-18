@@ -6,4 +6,4 @@
 
 ## Decisions
 - Retry policy: 4 attempts
-- Owner: Architecture Board
+- Owner: Mobile Team
