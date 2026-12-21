@@ -14,3 +14,6 @@ Confirmed fixed in production after the 14:00 deploy.
 
 ## Update 2026-12-14 09:04
 This also affects the mobile app, cc mobile team.
+
+## Update 2026-12-21 09:04
+Metrics after the fix: p95 latency down from 840 ms to 310 ms.
