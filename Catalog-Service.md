@@ -14,3 +14,6 @@ Metrics after the fix: p95 latency down from 840 ms to 310 ms.
 
 ## Update 2026-12-15 07:09
 Blocked on the payments provider sandbox, they have an outage.
+
+## Update 2026-12-21 17:04
+Metrics after the fix: p95 latency down from 840 ms to 310 ms.
