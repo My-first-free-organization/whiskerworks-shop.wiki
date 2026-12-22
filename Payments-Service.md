@@ -20,3 +20,6 @@ QA verified on Chrome, Firefox and Safari. Moving to Done.
 
 ## Update 2026-12-16 06:56
 QA verified on Chrome, Firefox and Safari. Moving to Done.
+
+## Update 2026-12-22 17:06
+Customer escalation from the support queue, bumping priority.
