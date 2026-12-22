@@ -17,3 +17,6 @@ Confirmed fixed in production after the 14:00 deploy.
 
 ## Update 2026-12-15 13:39
 QA verified on Chrome, Firefox and Safari. Moving to Done.
+
+## Update 2026-12-22 13:05
+Design review scheduled for Thursday, mockups attached below.
