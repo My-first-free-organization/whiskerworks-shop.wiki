@@ -6,4 +6,4 @@
 
 ## Decisions
 - Retry policy: 3 attempts
-- Owner: Squad Window Perch R191
+- Owner: Squad Heated Bed R190
