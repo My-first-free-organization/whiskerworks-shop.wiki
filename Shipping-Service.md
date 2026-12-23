@@ -14,3 +14,6 @@ Blocked on the payments provider sandbox, they have an outage.
 
 ## Update 2026-12-16 13:04
 Confirmed fixed in production after the 14:00 deploy.
+
+## Update 2026-12-23 07:41
+Could we split this into two tickets? The API part and the UI part are independent.
